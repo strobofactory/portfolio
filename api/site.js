@@ -29,7 +29,18 @@ module.exports = (req, res) => {
       <div class="caseStack"><span>Python</span><span>GitHub</span><span>GitHub Actions</span><span>Make</span><span>Google Sheets</span><span>Google Drive</span><span>ChatGPT</span><span>Codex</span><span>Gmail</span><span>Google Calendar</span><span>REST API</span><span>HTML / RSS / PDF</span><span>JSON / CSV</span></div>
     </div>
   </article>
-  <article class="caseStudy">
+<article class="caseStudy">
+    <div class="caseIntro"><p class="category">Accounting Automation / AI + API Integration</p><h3>Accounting Automation Platform</h3><p class="desc">AI・会計API・業務ツールを統合した経理オペレーション基盤</p></div>
+    <div class="caseBody">
+      <p>Claude Codeと会計APIを中核に、Gmail、Google Drive、Google Sheets、Slack、Make、macOSの定期実行を組み合わせ、領収書集約、月次管理、請求業務、経理通知、会計処理の下準備までを一つの運用フローとして構築しています。</p>
+      <p>日次・月次処理はスケジュール実行し、結果をSlackへ自動通知。複数のメールアドレスに届く領収書・請求書を集約し、検索条件による抽出、ファイル名の標準化、共有ドライブへの保存、会計システムへの受け渡しまでを自動化しています。</p>
+      <p class="caseWide">資金繰り管理ではGoogle Sheets APIとPythonを利用し、独自の月次フォーマットを自動生成。請求業務も旧サービスから会計基盤へ移行し、過去の請求書・見積書あわせて1,012件をアーカイブしたうえで、定期請求・提出リマインド・アップロード通知を統合しています。</p>
+      <p class="caseWide">自動化できる範囲と人が判断すべき範囲を明確に分離し、API連携時の二重計上リスクや、UIでのみ扱うべき処理なども実運用の中で検証。判断に迷う処理は保留し、AI、担当者、会計システム、税務判断の責任境界を崩さない設計にしています。</p>
+      <div class="caseMeta"><div><strong>Scheduled</strong><span>Daily / Monthly operations</span></div><div><strong>Integrated</strong><span>Accounting / Mail / Drive / Slack</span></div><div><strong>Guardrailed</strong><span>Human review / Exception handling</span></div></div>
+      <div class="caseStack"><span>Claude Code</span><span>freee API / MCP</span><span>Python</span><span>Gmail</span><span>Google Drive</span><span>Google Sheets API</span><span>Slack</span><span>Google Apps Script</span><span>Make</span><span>launchd</span></div>
+    </div>
+  </article>
+<article class="caseStudy">
     <div class="caseIntro">
       <p class="category">Business Automation / Sales Operations</p>
       <h3>Sales Automation Platform</h3>
@@ -43,7 +54,7 @@ module.exports = (req, res) => {
       <div class="caseStack"><span>Python</span><span>Git / GitHub</span><span>Gmail</span><span>Web Forms</span><span>API Integration</span><span>Logging</span><span>State Management</span></div>
     </div>
   </article>
-  <article class="caseStudy">
+<article class="caseStudy">
     <div class="caseIntro"><p class="category">Slack / Operations Automation</p><h3>Slack Operations Automation</h3><p class="desc">Slackを業務システムの通知・運用インターフェースとして活用</p></div>
     <div class="caseBody">
       <p>Slackを単なるチャットツールではなく、営業や社内業務の実行結果、進捗、エラー、定期情報を集約する運用基盤として利用。外部システムやAPIから必要な情報を自動通知できる構成を開発しています。</p>
@@ -51,17 +62,6 @@ module.exports = (req, res) => {
       <p class="caseWide">営業自動化や各種業務ツールと組み合わせ、異常時の通知、処理結果の共有、定期レポートなど、人が確認すべきポイントをSlackへ集約することで、日常業務の確認コストを減らす運用を構築しています。</p>
       <div class="caseMeta"><div><strong>Slack</strong><span>Operations interface</span></div><div><strong>Integrated</strong><span>GAS / APIs / Business tools</span></div><div><strong>Automated</strong><span>Alerts / Reports / Status</span></div></div>
       <div class="caseStack"><span>Slack</span><span>Google Apps Script</span><span>API Integration</span><span>Automation</span><span>Notifications</span><span>Operations</span></div>
-    </div>
-  </article>
-  <article class="caseStudy">
-    <div class="caseIntro"><p class="category">Accounting Automation / AI + API Integration</p><h3>Accounting Automation Platform</h3><p class="desc">AI・会計API・業務ツールを統合した経理オペレーション基盤</p></div>
-    <div class="caseBody">
-      <p>Claude Codeと会計APIを中核に、Gmail、Google Drive、Google Sheets、Slack、Make、macOSの定期実行を組み合わせ、領収書集約、月次管理、請求業務、経理通知、会計処理の下準備までを一つの運用フローとして構築しています。</p>
-      <p>日次・月次処理はスケジュール実行し、結果をSlackへ自動通知。複数のメールアドレスに届く領収書・請求書を集約し、検索条件による抽出、ファイル名の標準化、共有ドライブへの保存、会計システムへの受け渡しまでを自動化しています。</p>
-      <p class="caseWide">資金繰り管理ではGoogle Sheets APIとPythonを利用し、独自の月次フォーマットを自動生成。請求業務も旧サービスから会計基盤へ移行し、過去の請求書・見積書あわせて1,012件をアーカイブしたうえで、定期請求・提出リマインド・アップロード通知を統合しています。</p>
-      <p class="caseWide">自動化できる範囲と人が判断すべき範囲を明確に分離し、API連携時の二重計上リスクや、UIでのみ扱うべき処理なども実運用の中で検証。判断に迷う処理は保留し、AI、担当者、会計システム、税務判断の責任境界を崩さない設計にしています。</p>
-      <div class="caseMeta"><div><strong>Scheduled</strong><span>Daily / Monthly operations</span></div><div><strong>Integrated</strong><span>Accounting / Mail / Drive / Slack</span></div><div><strong>Guardrailed</strong><span>Human review / Exception handling</span></div></div>
-      <div class="caseStack"><span>Claude Code</span><span>freee API / MCP</span><span>Python</span><span>Gmail</span><span>Google Drive</span><span>Google Sheets API</span><span>Slack</span><span>Google Apps Script</span><span>Make</span><span>launchd</span></div>
     </div>
   </article>`;
 
@@ -72,15 +72,6 @@ module.exports = (req, res) => {
     <div><div class="kicker">LANDING PAGE / PRODUCT SITE</div><h2>Landing pages</h2></div>
   </div>
   <div class="landingGrid">
-    <a class="landingCard" href="https://yamago.hapiveri.com/" target="_blank" rel="noreferrer">
-      <div class="landingShot"><img src="/assets/lp-yamago.jpg?v=20261029" alt="yamago ランディングページ" loading="lazy" decoding="async"></div>
-      <div class="landingInfo">
-        <p class="category">Landing Page / iOS + Apple Watch</p>
-        <h3>yamago</h3>
-        <p class="desc">登山GPS・オフライン地図アプリ「yamago」の製品LP。Apple Watch連携、登山記録、地図機能、アプリへの導線を1ページで設計・実装。</p>
-        <span class="landingLink">View live site ↗</span>
-      </div>
-    </a>
     <a class="landingCard" href="https://kokone.hapiveri.com/" target="_blank" rel="noreferrer">
       <div class="landingShot"><img src="/assets/lp-kokone.jpg?v=20261015" alt="ここね / Kokone ランディングページ" loading="lazy" decoding="async"></div>
       <div class="landingInfo">
@@ -90,7 +81,16 @@ module.exports = (req, res) => {
         <span class="landingLink">View live site ↗</span>
       </div>
     </a>
-    <a class="landingCard" href="https://sweepline.strobofactory.net/" target="_blank" rel="noreferrer">
+<a class="landingCard" href="https://yamago.hapiveri.com/" target="_blank" rel="noreferrer">
+      <div class="landingShot"><img src="/assets/lp-yamago.jpg?v=20261029" alt="yamago ランディングページ" loading="lazy" decoding="async"></div>
+      <div class="landingInfo">
+        <p class="category">Landing Page / iOS + Apple Watch</p>
+        <h3>yamago</h3>
+        <p class="desc">登山GPS・オフライン地図アプリ「yamago」の製品LP。Apple Watch連携、登山記録、地図機能、アプリへの導線を1ページで設計・実装。</p>
+        <span class="landingLink">View live site ↗</span>
+      </div>
+    </a>
+<a class="landingCard" href="https://sweepline.strobofactory.net/" target="_blank" rel="noreferrer">
       <div class="landingShot"><img src="/assets/lp-sweepline.jpg?v=20261008" alt="Sweepline for Mac ランディングページ" loading="lazy" decoding="async"></div>
       <div class="landingInfo">
         <p class="category">Landing Page / macOS Utility</p>
@@ -99,7 +99,7 @@ module.exports = (req, res) => {
         <span class="landingLink">View live site ↗</span>
       </div>
     </a>
-    <a class="landingCard" href="https://pkpassport.strobofactory.net/" target="_blank" rel="noreferrer">
+<a class="landingCard" href="https://pkpassport.strobofactory.net/" target="_blank" rel="noreferrer">
       <div class="landingShot"><img src="/assets/lp-pkpassport.jpg?v=20261008" alt="PKPassport for Mac ランディングページ" loading="lazy" decoding="async"></div>
       <div class="landingInfo">
         <p class="category">Landing Page / macOS Utility</p>
@@ -111,12 +111,12 @@ module.exports = (req, res) => {
   </div>
 </section>`;
 
-    html = html.replace('<section class="systems" id="systems">', lpSection + '\n<section class="systems" id="systems">');
+    const systemsSection = /<section class="systems" id="systems">[\s\S]*?<\/section>/;
+    if (!systemsSection.test(html)) throw new Error('systems section not found');
+    html = html.replace(systemsSection, section => section.replace('</section>', extraCases + '\n</section>'));
 
-    const marker = '</section>\n</main>';
-    const pos = html.lastIndexOf(marker);
-    if (pos === -1) throw new Error('systems section marker not found');
-    html = html.slice(0, pos) + extraCases + html.slice(pos);
+    if (!html.includes('</main>')) throw new Error('main marker not found');
+    html = html.replace('</main>', lpSection + '\n</main>');
 
     const responsiveCss = `
 <style id="products-responsive-v2">
@@ -176,7 +176,7 @@ img{max-width:100%}
   .heroMeta{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px;margin-top:28px;padding-top:18px}
   .heroStat:last-child{grid-column:1/-1}
   .heroVisual{width:124%;margin:12px -12% 0}
-  .products{padding:54px 18px 70px}
+  .products{padding:0 18px 70px}
   .landingPages{padding:0 18px 70px}
   .landingGrid{grid-template-columns:1fr;gap:24px}
   .landingHead{margin-bottom:24px}
@@ -185,7 +185,7 @@ img{max-width:100%}
   .websiteDetails p{font-size:12.5px;line-height:1.75}
   .websiteMeta{grid-template-columns:1fr;gap:12px}
   .websiteMeta>div:last-child{grid-column:auto}
-  .systems{padding:0 18px 70px}
+  .systems{padding:54px 18px 70px}
   .sectionHead,.systemsHead{margin-bottom:28px}
   h2{font-size:clamp(38px,13vw,58px);overflow-wrap:anywhere}
   .filters{width:100%;gap:12px 16px;justify-content:flex-start}
