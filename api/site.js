@@ -11,6 +11,24 @@ module.exports = (req, res) => {
       .replace('Client systems &amp; platforms', 'Client systems &amp; automation');
 
     const extraCases = `
+  <article class="caseStudy" id="public-procurement">
+    <div class="caseIntro">
+      <p class="category">AI / Public Procurement / Sales DX</p>
+      <h3>AI-Powered Public Procurement Intelligence System</h3>
+      <p class="desc">官公需営業・入札情報分析AIシステム</p>
+      <p class="desc" style="margin-top:12px">全国の調達情報の収集から案件審査、資格管理、応募準備、経営判断までを統合する自社開発のAI営業支援システム。</p>
+      <p class="category" style="margin-top:22px">IN-HOUSE / IN PRODUCTION</p>
+    </div>
+    <div class="caseBody">
+      <p>全国の行政機関、大学・研究機関、独立行政法人、公共インフラ事業者などの公開調達情報をAPI・HTML・RSS・PDFから収集。PythonとGitHub Actions、Makeによる定期実行、3日間の輪番巡回、優先処理、チェックポイント、障害検知と手動確認への切り替えを実装しています。</p>
+      <p>公告を共通形式に正規化し、案件IDやハッシュ値で重複排除・変更検知を行います。参加申込、質問、提案、入札、履行などの期限を分離し、画像PDFや矛盾する日付は原文確認へ振り分けます。Google Sheetsを正本として案件、資格、応募、競合、落札結果、変更履歴、実行ログ、営業工数、KPI、証明書などを一元管理しています。</p>
+      <p class="caseWide">自社の事業領域、法人・担当者の実績、必要資格、再委託条件、履行能力をルールと生成AIで照合。資格取得後は等級・品目・地域・有効期間・提出期限などを基に再審査候補を抽出します。過去の落札額や競合情報も参照し、企画提案書、工程表、制作体制、原価積算、適正見積、粗利益率、資金繰りの検討を支援します。</p>
+      <p class="caseWide">収集・正規化などの自動処理と、ChatGPT・Codexによる半自動の分析・応募準備を分離。AIは分析・提案、Makeは承認範囲内のデータ連携・実行、代表者は正式応募・契約・対外連絡・本番変更の最終承認を担います。非公開の資料管理、変更履歴、更新結果の読み戻し検証を含め、既存のクラウドサービスとPythonを統合した本番運用基盤です。</p>
+      <div class="caseMeta"><div><strong>275</strong><span>Monitoring inventory entries</span></div><div><strong>148</strong><span>Configured collection routes</span></div><div><strong>8,288</strong><span>Education / research directory rows</span></div><div><strong>82</strong><span>Regression tests passed</span></div><div><strong>97.5%</strong><span>78 / 80 routes · Dec 11 AM</span></div><div><strong>43</strong><span>Qualification schemes managed</span></div></div>
+      <p class="caseWide" style="font-size:12px;color:var(--muted)">2026年12月11日時点の自社運用実績。自動収集設定148経路の内訳はHTML 113・官公需情報API 29・RSS 6で、同一機関の複数窓口や部分収集を含みます。148の独立機関での正常稼働を意味するものではありません。回帰テスト82件合格は本番反映前の追加3機関を含みます。行政機関からの受託開発ではなく自社開発・自社運用の実績であり、営業工数削減率や受注への貢献額は未測定です。</p>
+      <div class="caseStack"><span>Python</span><span>GitHub</span><span>GitHub Actions</span><span>Make</span><span>Google Sheets</span><span>Google Drive</span><span>ChatGPT</span><span>Codex</span><span>Gmail</span><span>Google Calendar</span><span>REST API</span><span>HTML / RSS / PDF</span><span>JSON / CSV</span></div>
+    </div>
+  </article>
   <article class="caseStudy">
     <div class="caseIntro">
       <p class="category">Business Automation / Sales Operations</p>
